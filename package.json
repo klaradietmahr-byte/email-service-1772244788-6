@@ -1,0 +1,13 @@
+{
+  "name": "email-service-1772244788-6",
+  "version": "1.0.0",
+  "description": "Professional library for modern development",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src"
+  },
+  "author": "klaradietmahr-byte",
+  "license": "MIT"
+}
